@@ -1,0 +1,28 @@
+-- Autocmds are automatically loaded on the VeryLazy event
+-- Default autocmds that are always set: https://github.com/LazyVim/LazyVim/blob/main/lua/lazyvim/config/autocmds.lua
+--
+-- Add any additional autocmds here
+-- with `vim.api.nvim_create_autocmd`
+
+-- vim.o.background = "dark" -- or "light" for light mode
+-- Auto command to run this function on startup (idk how that works)
+-- vim.api.nvim_create_autocmd({} ,{
+--   pattern = "*",
+--   callback = function()
+--     local day_start = 8 -- 08:00
+--     local night_start = 18 --18:00
+--     --get current time based on system
+--     local current_time = tonumber(os.date("%H"))
+--     if current_time >= day_start and current_time < night_start then
+--       --Daytime, easier to read light mode
+--       vim.o.background = "light"
+--     else
+--       --night time, batman shandis
+--       vim.o.background = "dark"
+--     end
+--     -- vim.cmd([[colorscheme gruvbox]])
+--   end,
+-- })
+
+-- Or remove existing autocmds by their group name (which is prefixed with `lazyvim_` for the defaults)
+-- e.g. vim.api.nvim_del_augroup_by_name("lazyvim_wrap_spell")
